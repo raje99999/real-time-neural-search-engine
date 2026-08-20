@@ -251,9 +251,14 @@ Answer:
 """
 
         result = local_model(
-            prompt,
-            max_new_tokens=150
-        )
+    prompt,
+    max_new_tokens=80,
+    do_sample=True,
+    temperature=0.7,
+    top_p=0.9,
+    repetition_penalty=1.5,
+    no_repeat_ngram_size=3
+)
 
         st.subheader("🤖 AI Answer")
         st.write(result[0]["generated_text"])
