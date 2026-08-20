@@ -1,0 +1,11 @@
+id,title,content
+1,Machine Learning,"Machine learning allows computers to learn patterns from data and make predictions."
+2,Linear Regression,"Linear regression is a supervised learning algorithm used to predict continuous numerical values."
+3,Logistic Regression,"Logistic regression is a classification algorithm used for binary classification problems."
+4,Decision Tree,"A decision tree makes predictions by splitting data based on feature conditions."
+5,Random Forest,"Random Forest combines multiple decision trees to improve accuracy and reduce overfitting."
+6,Neural Networks,"Neural networks are machine learning models inspired by the human brain and used in deep learning."
+7,CNN,"Convolutional Neural Networks are commonly used for image classification and computer vision."
+8,NLP,"Natural Language Processing allows computers to understand and process human language."
+9,Time Series,"Time series analysis studies data collected over time and is used for forecasting."
+10,Model Evaluation,"Model evaluation uses accuracy, precision, recall, F1 score, MAE and MSE."
